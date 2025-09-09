@@ -1,0 +1,73 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color:khaki;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Main container for pages */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Navbar styles */
+.navbar {
+  background-color: #007bff;
+  padding: 1rem 2rem;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* User Profile card */
+.user-card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-top: 2rem;
+}
+
+.user-card h3 {
+  margin-bottom: 1rem;
+  color: #007bff;
+}
+
+.user-card p {
+  margin: 0.5rem 0;
+}
+
+.user-card strong {
+  color: #444;
+}
+
+/* Loading & error states */
+.loading {
+  font-size: 1.2rem;
+  color: #007bff;
+}
+
+.error {
+  font-size: 1.2rem;
+  color: red;
+  font-weight: bold;
+}
